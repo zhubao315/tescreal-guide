@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fhi",
+    "name": "Future of Humanity Institute",
+    "name_zh": "人类未来研究所",
+    "type": "university research institute",
+    "founded": 2005,
+    "status": "closed",
+    "location": "Oxford, United Kingdom",
+    "sources": ["Wikipedia: Future of Humanity Institute（二手综述，等级 C）"]
+  },
+  {
+    "id": "cea",
+    "name": "Centre for Effective Altruism",
+    "name_zh": "有效利他主义中心",
+    "type": "nonprofit",
+    "founded": 2011,
+    "status": "active",
+    "location": "Oxford, United Kingdom",
+    "sources": ["centreforeffectivealtruism.org（机构官网）"]
+  },
+  {
+    "id": "gwwc",
+    "name": "Giving What We Can",
+    "name_zh": "尽己所能捐赠",
+    "type": "nonprofit",
+    "founded": 2009,
+    "status": "active",
+    "location": "Oxford, United Kingdom",
+    "sources": ["givingwhatwecan.org（机构官网）"]
+  },
+  {
+    "id": "miri",
+    "name": "Machine Intelligence Research Institute",
+    "name_zh": "机器智能研究所",
+    "type": "nonprofit research institute",
+    "founded": 2000,
+    "status": "active",
+    "location": "Berkeley, United States",
+    "sources": ["intelligence.org（机构官网）", "Wikipedia: MIRI（二手综述，等级 C）"]
+  },
+  {
+    "id": "dair",
+    "name": "Distributed AI Research Institute",
+    "name_zh": "分布式人工智能研究所",
+    "type": "nonprofit research institute",
+    "founded": 2021,
+    "status": "active",
+    "location": "United States",
+    "sources": ["dair-institute.org（机构官网）"]
+  },
+  {
+    "id": "extropy-institute",
+    "name": "Extropy Institute",
+    "name_zh": "扩展主义研究所",
+    "type": "nonprofit",
+    "founded": 1992,
+    "status": "closed",
+    "location": "United States",
+    "sources": ["Wikipedia: Extropianism（二手综述，等级 C）", "Max More, The Principles of Extropy（一手文本）"]
+  },
+  {
+    "id": "alcor",
+    "name": "Alcor Life Extension Foundation",
+    "name_zh": "阿尔科生命延续基金会",
+    "type": "nonprofit",
+    "founded": 1972,
+    "status": "active",
+    "location": "Scottsdale, United States",
+    "sources": ["alcor.org（机构官网）", "Wikipedia: Max More（二手综述，等级 C）"]
+  },
+  {
+    "id": "fli",
+    "name": "Future of Life Institute",
+    "name_zh": "生命未来研究所",
+    "type": "nonprofit",
+    "founded": 2014,
+    "status": "active",
+    "location": "Cambridge, United States",
+    "sources": ["futureoflife.org（机构官网）", "superintelligence-statement.org（机构声明）"]
+  }
+]

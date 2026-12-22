@@ -60,7 +60,7 @@ function resolves(fromFile, target) {
     if (existsSync(full) && statSync(full).isFile()) return true;
     // directory: served as README.md or index.html by GitHub Pages
     if (existsSync(full) && statSync(full).isDirectory()) {
-      if (existsSync(join(full, 'index.html')) || existsSync(join(full, 'README.md'))) return true;
+      if (['index.html', 'index.md', 'README.md', 'README.html'].some((f) => existsSync(join(full, f)))) return true;
     }
   }
   return false;
@@ -106,7 +106,7 @@ if (!index.includes('Extropianism')) err('index.html', 'Extropianism missing');
 // ---------------------------------------------------------------- 3. frontmatter
 const STATUS = new Set(['draft', 'reviewed', 'verified', 'deprecated']);
 const CONFIDENCE = new Set(['high', 'medium', 'low']);
-const TYPES = new Set(['figure', 'movement', 'critique', 'concept']);
+const TYPES = new Set(['figure', 'movement', 'critique', 'concept', 'report']);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 for (const file of mdFiles) {
   const text = readFileSync(file, 'utf8');
@@ -130,6 +130,55 @@ for (const file of mdFiles) {
   if (fields.confidence && !CONFIDENCE.has(fields.confidence)) err(rel(file), `invalid confidence "${fields.confidence}"`);
   if (fields.updated_at && !DATE.test(fields.updated_at)) err(rel(file), `updated_at must be YYYY-MM-DD, got "${fields.updated_at}"`);
   if (!block.some((l) => l.startsWith('sources:'))) warn(rel(file), 'frontmatter has no sources list');
+}
+
+// ---------------------------------------------------------------- 3b. entity data
+const dataDir = join(ROOT, 'data');
+if (existsSync(dataDir)) {
+  const load = (f) => JSON.parse(readFileSync(join(dataDir, f), 'utf8'));
+  try {
+    const people = load('people.json');
+    const orgs = load('organizations.json');
+    const rels = load('relationships.json');
+    const byId = new Map();
+    const checkEntity = (file, items, required, prefix) => {
+      for (const item of items) {
+        for (const k of required) {
+          if (item[k] === undefined) err(`data/${file}`, `${item.id || '?'} missing field "${k}"`);
+        }
+        if (!item.id) err(`data/${file}`, 'entity without id');
+        if (byId.has(item.id)) err(`data/${file}`, `duplicate entity id "${item.id}"`);
+        byId.set(item.id, { ...item, _kind: prefix });
+        if (!Array.isArray(item.sources) || item.sources.length === 0) {
+          err(`data/${file}`, `${item.id}: sources must be a non-empty array`);
+        }
+      }
+    };
+    checkEntity('people.json', people, ['id', 'name', 'role', 'sources'], 'person');
+    checkEntity('organizations.json', orgs, ['id', 'name', 'type', 'status', 'sources'], 'org');
+
+    const RELATIONS = new Set(['founded', 'employed_by', 'board_member', 'advisor', 'invested_in',
+      'funded_by', 'collaborated_with', 'influenced_by', 'criticized_by', 'self_identified_as']);
+    const BASIS = new Set(['self_identified', 'expressed_affinity', 'organizational', 'collaboration',
+      'researcher_overlap', 'critic', 'insufficient']);
+    const GRADES = new Set(['A', 'B', 'C', 'D']);
+    const relIds = new Set();
+    for (const r of rels) {
+      for (const k of ['id', 'from', 'relation', 'to', 'association_basis', 'evidence_grade', 'source']) {
+        if (r[k] === undefined) err('data/relationships.json', `${r.id || '?'} missing field "${k}"`);
+      }
+      if (relIds.has(r.id)) err('data/relationships.json', `duplicate relationship id "${r.id}"`);
+      relIds.add(r.id);
+      if (!byId.has(r.from)) err('data/relationships.json', `${r.id}: unknown from "${r.from}"`);
+      if (!byId.has(r.to)) err('data/relationships.json', `${r.id}: unknown to "${r.to}"`);
+      if (!RELATIONS.has(r.relation)) err('data/relationships.json', `${r.id}: invalid relation "${r.relation}"`);
+      if (!BASIS.has(r.association_basis)) err('data/relationships.json', `${r.id}: invalid association_basis "${r.association_basis}"`);
+      if (!GRADES.has(r.evidence_grade)) err('data/relationships.json', `${r.id}: invalid evidence_grade "${r.evidence_grade}"`);
+    }
+    console.log(`entities: ${people.length} people, ${orgs.length} organizations, ${rels.length} relationships`);
+  } catch (e) {
+    err('data/', `entity data invalid: ${String(e).slice(0, 120)}`);
+  }
 }
 
 // ---------------------------------------------------------------- 4. evidence tags

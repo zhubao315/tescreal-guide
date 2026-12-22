@@ -1,0 +1,122 @@
+[
+  {
+    "id": "rel-001",
+    "from": "nick-bostrom",
+    "relation": "founded",
+    "to": "fhi",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2005",
+    "valid_to": "2024",
+    "source": "Wikipedia: Future of Humanity Institute（二手综述）",
+    "note": "创始人之一；FHI 于 2024 年关闭。"
+  },
+  {
+    "id": "rel-002",
+    "from": "nick-bostrom",
+    "relation": "employed_by",
+    "to": "fhi",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2005",
+    "valid_to": "2024",
+    "source": "Wikipedia: Future of Humanity Institute（二手综述）",
+    "note": "职务与离职细节需一手文件进一步核实。"
+  },
+  {
+    "id": "rel-003",
+    "from": "william-macaskill",
+    "relation": "founded",
+    "to": "gwwc",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2009",
+    "valid_to": null,
+    "source": "givingwhatwecan.org（机构官网）",
+    "note": "与 Toby Ord 共同发起。"
+  },
+  {
+    "id": "rel-004",
+    "from": "toby-ord",
+    "relation": "founded",
+    "to": "gwwc",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2009",
+    "valid_to": null,
+    "source": "givingwhatwecan.org（机构官网）",
+    "note": "Giving What We Can 的发起人。"
+  },
+  {
+    "id": "rel-005",
+    "from": "william-macaskill",
+    "relation": "founded",
+    "to": "cea",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2011",
+    "valid_to": null,
+    "source": "centreforeffectivealtruism.org（机构官网）",
+    "note": "联合创始人之一。"
+  },
+  {
+    "id": "rel-006",
+    "from": "eliezer-yudkowsky",
+    "relation": "founded",
+    "to": "miri",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2000",
+    "valid_to": null,
+    "source": "intelligence.org（机构官网）",
+    "note": "前身为 Singularity Institute for Artificial Intelligence。"
+  },
+  {
+    "id": "rel-007",
+    "from": "timnit-gebru",
+    "relation": "founded",
+    "to": "dair",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2021",
+    "valid_to": null,
+    "source": "dair-institute.org（机构官网）",
+    "note": "DAIR 创始人。"
+  },
+  {
+    "id": "rel-008",
+    "from": "max-more",
+    "relation": "founded",
+    "to": "extropy-institute",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "1992",
+    "valid_to": "2006",
+    "source": "Wikipedia: Extropianism（二手综述）",
+    "note": "与 Tom Bell 等共同创办；机构 2006 年后停止运营。"
+  },
+  {
+    "id": "rel-009",
+    "from": "max-more",
+    "relation": "employed_by",
+    "to": "alcor",
+    "association_basis": "organizational",
+    "evidence_grade": "C",
+    "valid_from": "2011",
+    "valid_to": "2020",
+    "source": "Wikipedia: Max More（二手综述）",
+    "note": "任总裁兼 CEO。"
+  },
+  {
+    "id": "rel-010",
+    "from": "emile-torres",
+    "relation": "collaborated_with",
+    "to": "timnit-gebru",
+    "association_basis": "collaboration",
+    "evidence_grade": "A",
+    "valid_from": "2023",
+    "valid_to": "2024",
+    "source": "Gebru, T. & Torres, É. (2024). The TESCREAL bundle. First Monday（合著论文）",
+    "note": "合作关系，不代表组织隶属。"
+  }
+]

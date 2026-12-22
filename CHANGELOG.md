@@ -7,6 +7,21 @@
 
 ## [Unreleased]
 
+## [2.2] - 2026-12-22
+
+### Changed
+- **定位升级为 Research Atlas**：首页改版为「技术思想 · 科技网络 · 现实 · 批判」四层研究图谱，视觉系统换装 Midnight `#0B1420` / Slate `#243A55` / Archive Gold `#D2B47A` / Paper `#E9E6DE`；标题改学术衬线，削减霓虹与动效。
+- **首屏重构**：英文研究宣言 + 中文定位 + 四层 chips + 研究文献库入口；导航精简为研究型一级入口。
+- 知识库统计保持实数口径（13 人物档案 / 5 概念条目 / 1 批判长文）。
+
+### Added
+- 首页新板块：研究图谱四层、研究专题六项（AGI/资本/生育主义/增强/治理/宇宙主义）、观点对照（steelman）、What We Don't Know、研究文献库入口。
+- `research/index.md`：证据 A–D 标准、六个专题（研究问题/已核验资料/尚未解决）、2026 年度观察、方法与更正政策。
+- 已核验资料：MIT AI Risk Repository 2026-12-17 更新（新增 53 份文献、1,842 项风险 → 累计 127 份、3,400 项）；Geiger (2026) 生育主义论文（Science as Culture）。
+- `data/`：人物/组织/关系数据集 + Schema + CI 校验（关系必须带 `association_basis` 与 `evidence_grade`，禁止无来源的金额与归属断言）。
+- SEO/工程：canonical、OG/Twitter、JSON-LD、`robots.txt`、`_config.yml`（jekyll-sitemap 自动生成 sitemap）。
+
+
 ## [2.1] - 2026-12-22
 
 ### Changed

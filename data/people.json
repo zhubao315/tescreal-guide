@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nick-bostrom",
+    "name": "Nick Bostrom",
+    "name_zh": "尼克·博斯特罗姆",
+    "role": "philosopher",
+    "region": "Sweden / United Kingdom",
+    "sources": ["Wikipedia: Nick Bostrom（二手综述，等级 C，2026-12-22 访问）"]
+  },
+  {
+    "id": "william-macaskill",
+    "name": "William MacAskill",
+    "name_zh": "威廉·麦卡斯基尔",
+    "role": "philosopher",
+    "region": "United Kingdom",
+    "sources": ["Wikipedia: William MacAskill（二手综述，等级 C）"]
+  },
+  {
+    "id": "toby-ord",
+    "name": "Toby Ord",
+    "name_zh": "托比·奥德",
+    "role": "philosopher",
+    "region": "Australia / United Kingdom",
+    "sources": ["Ord, T. (2020). The Precipice（一手著作）"]
+  },
+  {
+    "id": "peter-singer",
+    "name": "Peter Singer",
+    "name_zh": "彼得·辛格",
+    "role": "philosopher",
+    "region": "Australia / United States",
+    "sources": ["Singer, P. (1972). Famine, Affluence, and Morality（一手论文）"]
+  },
+  {
+    "id": "eliezer-yudkowsky",
+    "name": "Eliezer Yudkowsky",
+    "name_zh": "埃利泽·尤德科夫斯基",
+    "role": "AI researcher / writer",
+    "region": "United States",
+    "sources": ["intelligence.org（机构官网）", "Wikipedia: Eliezer Yudkowsky（二手综述，等级 C）"]
+  },
+  {
+    "id": "timnit-gebru",
+    "name": "Timnit Gebru",
+    "name_zh": "蒂姆尼特·格布鲁",
+    "role": "computer scientist",
+    "region": "United States / Ethiopia",
+    "sources": ["dair-institute.org（机构官网）", "Gebru, T. & Torres, É. (2024). First Monday（一手论文）"]
+  },
+  {
+    "id": "emile-torres",
+    "name": "Émile Torres",
+    "name_zh": "埃米尔·托雷斯",
+    "role": "philosopher",
+    "region": "Germany / United States",
+    "sources": ["Gebru, T. & Torres, É. (2024). First Monday（一手论文）", "Torres, É. (2025). Bioethics（一手论文）"]
+  },
+  {
+    "id": "max-more",
+    "name": "Max More",
+    "name_zh": "马克斯·莫尔",
+    "role": "philosopher / futurist",
+    "region": "United Kingdom / United States",
+    "sources": ["Wikipedia: Max More（二手综述，等级 C）", "More, M. The Principles of Extropy（一手文本）"]
+  }
+]

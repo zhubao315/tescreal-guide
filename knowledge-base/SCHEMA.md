@@ -6,7 +6,7 @@
 
 ```yaml
 ---
-type: concept            # figure | movement | critique | concept
+type: concept            # figure | movement | critique | concept | report
 status: draft            # draft | reviewed | verified | deprecated
 confidence: medium      # high | medium | low
 updated_at: 2026-12-22   # YYYY-MM-DD
@@ -21,7 +21,7 @@ counterarguments:       # 对本文主要论断的反驳或未决争议（可为
 
 | 字段 | 必填 | 取值 | 含义 |
 |:---|:---:|:---|:---|
-| `type` | ✅ | `figure` / `movement` / `critique` / `concept` | 条目类别，决定在索引中的分组 |
+| `type` | ✅ | `figure` / `movement` / `critique` / `concept` / `report` | 条目类别，决定在索引中的分组 |
 | `status` | ✅ | `draft` / `reviewed` / `verified` / `deprecated` | 编写状态；`verified` 仅当主要断言都有一手来源 |
 | `confidence` | ✅ | `high` / `medium` / `low` | 对内容准确性的自评；与 `status` 独立 |
 | `updated_at` | ✅ | `YYYY-MM-DD` | 内容最后修改日期 |

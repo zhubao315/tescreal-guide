@@ -1,0 +1,12 @@
+title: TESCREAL Guide
+description: A Research Atlas of Technology, Ideology & Humanity
+url: https://zhubao315.github.io
+baseurl: /tescreal-guide
+lang: zh-CN
+
+# GitHub Pages whitelisted plugin: generates sitemap.xml at build time.
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - scripts
