@@ -20,7 +20,8 @@
 - 已核验资料：MIT AI Risk Repository 2026-12-17 更新（新增 53 份文献、1,842 项风险 → 累计 127 份、3,400 项）；Geiger (2026) 生育主义论文（Science as Culture）。
 - `data/`：人物/组织/关系数据集 + Schema + CI 校验（关系必须带 `association_basis` 与 `evidence_grade`，禁止无来源的金额与归属断言）。
 - SEO/工程：canonical、OG/Twitter、JSON-LD、`robots.txt`、`_config.yml`（jekyll-sitemap 自动生成 sitemap）。
-- `_layouts/atlas.html`：研究页共享布局——与落地页同一导航、配色（Midnight/Slate/Gold/Paper）与排版；`/research/#agi` 等锚点高亮；Jekyll `defaults` 自动应用于 `research/`。
+- `_layouts/atlas.html`：研究页共享布局——与落地页同一导航、配色（Midnight/Slate/Gold/Paper）与排版；`/research/#agi` 等锚点高亮；Jekyll `defaults` 自动应用于 `research/` 与 `knowledge-base/` 的 Markdown 页面。
+- **知识库整簇统一设计**：`knowledge-base/index.html` 按 Research Atlas 规格重写（同一导航/配色/字体，实数统计 7 流派·13 人物·5 概念·1 批判长文）；七个流派详情页注入共享主题层（只改外观与一处自指 logo，不动内容）；修复 `ai-alignment`、`technological-singularity`、`eugenics-connection` 三个知识库死链（补条目）。
 
 
 ## [2.1] - 2026-12-22

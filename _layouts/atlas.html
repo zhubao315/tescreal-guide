@@ -172,15 +172,15 @@
       <ul class="nav-links">
         <li><a href="{{ site.baseurl }}/#intro">研究总览</a></li>
         <li><a href="{{ site.baseurl }}/#modules">七大思想</a></li>
-        <li><a href="{{ site.baseurl }}/research/"{% if page.nav_active == 'research' %} class="active"{% endif %}>研究文献库</a></li>
-        <li><a href="{{ site.baseurl }}/knowledge-base/">知识库</a></li>
+        <li><a href="{{ site.baseurl }}/research/"{% if page.url contains '/research/' %} class="active"{% endif %}>研究文献库</a></li>
+        <li><a href="{{ site.baseurl }}/knowledge-base/"{% if page.url contains '/knowledge-base/' %} class="active"{% endif %}>知识库</a></li>
         <li><a href="{{ site.baseurl }}/#timeline">时间轴</a></li>
       </ul>
     </div>
   </nav>
 
   <main class="atlas-main" id="main-content">
-    <p class="breadcrumb"><a href="{{ site.baseurl }}/">TESCREAL Guide</a> / {{ page.title | default: "Research" }}</p>
+    <p class="breadcrumb"><a href="{{ site.baseurl }}/">TESCREAL Guide</a> / {% if page.url contains '/knowledge-base/' %}<a href="{{ site.baseurl }}/knowledge-base/">知识库</a>{% elsif page.url contains '/research/' %}<a href="{{ site.baseurl }}/research/">研究文献库</a>{% else %}{{ page.title | default: "Index" }}{% endif %}</p>
     {{ content }}
   </main>
 

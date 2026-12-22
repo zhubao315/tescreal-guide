@@ -345,6 +345,73 @@
             .content-card { padding: 1.5rem; }
         }
     </style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="atlas-theme">
+/* Research Atlas shared theme (2026-12-22): same palette as the landing page. */
+:root {
+  --bg-deep: #0B1420;
+  --bg-dark: #101B2D;
+  --bg-card: rgba(36, 58, 85, 0.32);
+  --text-primary: #E9E6DE;
+  --text-secondary: #AEB8C4;
+  --text-muted: #93A0B0;
+  --paper: #E9E6DE;
+  --gold: #D2B47A;
+  --border-subtle: rgba(233, 230, 222, 0.12);
+  --font-heading: 'Cormorant Garamond', 'Noto Serif SC', serif;
+  --color-t: #C98A9E;
+  --color-e1: #7FB3C4;
+  --color-s: #D2B47A;
+  --color-c: #7FA98F;
+  --color-r: #9B8FC4;
+  --color-e2: #C77F76;
+  --color-a: #6F8FBF;
+}
+body { background: var(--bg-deep); color: var(--text-primary); }
+.bg-gradient {
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(210, 180, 122, 0.10) 0%, transparent 52%),
+    radial-gradient(ellipse at 88% 28%, rgba(36, 58, 85, 0.55) 0%, transparent 62%),
+    linear-gradient(180deg, #0B1420 0%, #0D1725 50%, #0B1420 100%) !important;
+}
+.star { background: #D2B47A !important; }
+.header { background: rgba(11, 20, 32, 0.92) !important; border-bottom: 1px solid rgba(210, 180, 122, 0.18) !important; }
+.header-logo { font-family: var(--font-heading) !important; letter-spacing: 0.12em; color: var(--paper) !important; }
+.header-nav a, .header-back {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.74rem; letter-spacing: 0.10em; text-transform: uppercase;
+  color: var(--text-secondary) !important;
+}
+.header-nav a:hover, .header-back:hover { color: var(--gold) !important; }
+.hero-letter { font-family: var(--font-heading) !important; color: rgba(210, 180, 122, 0.35) !important; }
+.hero h1 { font-family: var(--font-heading) !important; font-weight: 600 !important; letter-spacing: 0.02em; }
+.hero-badge {
+  border-radius: 2px !important;
+  border-color: rgba(210, 180, 122, 0.35) !important;
+  color: var(--gold) !important;
+  background: transparent !important;
+}
+.hero-en { font-family: 'Space Grotesk', sans-serif !important; letter-spacing: 0.16em !important; text-transform: uppercase; color: var(--text-muted) !important; }
+.hero-desc { color: var(--text-secondary) !important; }
+.section-title { font-family: var(--font-heading) !important; font-weight: 600 !important; }
+.section-header { border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.6rem; }
+.content-card {
+  background: linear-gradient(180deg, rgba(36, 58, 85, 0.28), rgba(16, 27, 45, 0.45)) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+.content-card:hover { border-color: rgba(210, 180, 122, 0.35) !important; }
+.key-point { border-left-color: var(--gold) !important; background: rgba(210, 180, 122, 0.05) !important; }
+.quote { border-left-color: var(--gold) !important; }
+.related-card {
+  background: linear-gradient(180deg, rgba(36, 58, 85, 0.28), rgba(16, 27, 45, 0.45)) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 4px !important;
+}
+.footer { border-top: 1px solid rgba(210, 180, 122, 0.2) !important; }
+a { color: var(--gold); }
+</style>
 </head>
 <body>
     <div class="bg-gradient"></div>
@@ -360,6 +427,7 @@
         <a href="../index.html" class="header-logo">TESCREAL</a>
         <nav class="header-nav">
             <a href="../index.html">知识库</a>
+            <a href="../../research/">研究文献库</a>
             <a href="../../index.html">主页</a>
         </nav>
     </header>

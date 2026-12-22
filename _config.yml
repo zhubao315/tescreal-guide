@@ -17,3 +17,7 @@ defaults:
       path: "research"
     values:
       layout: atlas
+  - scope:
+      path: "knowledge-base"
+    values:
+      layout: atlas
