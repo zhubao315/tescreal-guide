@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="color-scheme" content="dark">
+  <title>{{ page.title | default: site.title }} · TESCREAL Guide</title>
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #0B1420;
+      --bg-dark: #101B2D;
+      --bg-card: rgba(36, 58, 85, 0.32);
+      --text-primary: #E9E6DE;
+      --text-secondary: #AEB8C4;
+      --text-muted: #93A0B0;
+      --gold: #D2B47A;
+      --paper: #E9E6DE;
+      --slate: #243A55;
+      --signal-red: #C4473A;
+      --border-subtle: rgba(233, 230, 222, 0.12);
+      --font-heading: 'Cormorant Garamond', 'Noto Serif SC', serif;
+      --font-body: 'Noto Sans SC', -apple-system, sans-serif;
+      --font-label: 'Space Grotesk', 'Noto Sans SC', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg-deep);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .bg {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(210, 180, 122, 0.10) 0%, transparent 52%),
+        radial-gradient(ellipse at 88% 28%, rgba(36, 58, 85, 0.55) 0%, transparent 62%),
+        linear-gradient(180deg, #0B1420 0%, #0D1725 50%, #0B1420 100%);
+    }
+    .bg::after {
+      content: ''; position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(233, 230, 222, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(233, 230, 222, 0.025) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+
+    /* ---- shared nav (same system as the landing page) ---- */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 0.9rem 1.5rem;
+      background: rgba(11, 20, 32, 0.92);
+      border-bottom: 1px solid rgba(210, 180, 122, 0.18);
+      backdrop-filter: blur(16px);
+    }
+    .nav-container {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .nav-logo {
+      font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: 0.12em;
+      color: var(--paper); text-decoration: none; white-space: nowrap;
+    }
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; overflow-x: auto; }
+    .nav-links a {
+      color: var(--text-secondary); text-decoration: none;
+      font-family: var(--font-label); font-size: 0.74rem; letter-spacing: 0.10em;
+      text-transform: uppercase; white-space: nowrap; transition: color .2s ease;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+
+    /* ---- page ---- */
+    .atlas-main { max-width: 880px; margin: 0 auto; padding: 7.5rem 1.5rem 5rem; }
+    .breadcrumb {
+      font-family: var(--font-label); font-size: 0.72rem; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--text-muted); margin-bottom: 1.5rem;
+    }
+    .breadcrumb a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+    .breadcrumb a:hover { text-decoration-thickness: 2px; }
+
+    .atlas-main h1 {
+      font-family: var(--font-heading); font-weight: 600;
+      font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15;
+      margin: 0 0 1rem; color: var(--paper);
+    }
+    .atlas-main h2 {
+      font-family: var(--font-heading); font-weight: 600;
+      font-size: clamp(1.55rem, 3.4vw, 2.15rem);
+      margin: 3.4rem 0 1rem; padding-top: 1.6rem;
+      border-top: 1px solid var(--border-subtle);
+      scroll-margin-top: 90px;
+      transition: background .3s ease;
+    }
+    .atlas-main h3 {
+      font-family: var(--font-heading); font-weight: 600;
+      font-size: 1.35rem; margin: 2rem 0 0.6rem; color: var(--paper);
+    }
+    .atlas-main h2.target-hit, .atlas-main h3.target-hit {
+      background: linear-gradient(90deg, rgba(210, 180, 122, 0.14), transparent 70%);
+      border-left: 3px solid var(--gold);
+      padding-left: 1rem; margin-left: -1rem;
+    }
+    .atlas-main p { color: var(--text-secondary); margin: 0.9rem 0; }
+    .atlas-main strong { color: var(--text-primary); }
+    .atlas-main a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+    .atlas-main a:hover { text-decoration-thickness: 2px; }
+    .atlas-main ul, .atlas-main ol { color: var(--text-secondary); padding-left: 1.35rem; }
+    .atlas-main li { margin: 0.4rem 0; }
+    .atlas-main li::marker { color: var(--gold); }
+    .atlas-main blockquote {
+      margin: 1.5rem 0; padding: 0.4rem 1.2rem;
+      border-left: 3px solid var(--gold);
+      background: rgba(210, 180, 122, 0.05);
+      color: var(--text-secondary);
+    }
+    .atlas-main code {
+      font-family: var(--font-label); font-size: 0.85em;
+      background: rgba(233, 230, 222, 0.07); padding: 0.1rem 0.35rem; border-radius: 2px;
+    }
+    .atlas-main hr { border: 0; border-top: 1px solid var(--border-subtle); margin: 2.5rem 0; }
+    .atlas-main table {
+      width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem;
+    }
+    .atlas-main th, .atlas-main td {
+      border: 1px solid var(--border-subtle); padding: 0.65rem 0.8rem;
+      text-align: left; vertical-align: top;
+    }
+    .atlas-main th {
+      font-family: var(--font-label); font-size: 0.76rem; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--paper);
+      background: rgba(210, 180, 122, 0.06);
+    }
+    .atlas-main td { color: var(--text-secondary); }
+    .atlas-main img { max-width: 100%; height: auto; }
+
+    /* ---- footer ---- */
+    .footer { border-top: 1px solid rgba(210, 180, 122, 0.2); padding: 3rem 1.5rem; text-align: center; }
+    .footer-logo { font-family: var(--font-heading); font-size: 1.4rem; letter-spacing: 0.14em; color: var(--paper); margin-bottom: 0.6rem; }
+    .footer-desc { color: var(--text-muted); font-size: 0.85rem; margin: 0 auto 1.2rem; max-width: 560px; }
+    .footer-links { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.2rem; }
+    .footer-links a {
+      color: var(--text-secondary); text-decoration: none;
+      font-family: var(--font-label); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copyright { color: var(--text-muted); font-size: 0.78rem; }
+    .footer-copyright a { color: var(--gold); text-decoration: underline; text-underline-offset: 2px; }
+
+    @media (max-width: 720px) {
+      .nav { padding: 0.8rem 1rem; }
+      .nav-logo { font-size: 1.25rem; }
+      .nav-links { gap: 1rem; }
+      .nav-links a { font-size: 0.68rem; }
+      .atlas-main { padding-top: 6rem; }
+      .atlas-main table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="主导航">
+    <div class="nav-container">
+      <a class="nav-logo" href="{{ site.baseurl }}/">TESCREAL</a>
+      <ul class="nav-links">
+        <li><a href="{{ site.baseurl }}/#intro">研究总览</a></li>
+        <li><a href="{{ site.baseurl }}/#modules">七大思想</a></li>
+        <li><a href="{{ site.baseurl }}/research/"{% if page.nav_active == 'research' %} class="active"{% endif %}>研究文献库</a></li>
+        <li><a href="{{ site.baseurl }}/knowledge-base/">知识库</a></li>
+        <li><a href="{{ site.baseurl }}/#timeline">时间轴</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="atlas-main" id="main-content">
+    <p class="breadcrumb"><a href="{{ site.baseurl }}/">TESCREAL Guide</a> / {{ page.title | default: "Research" }}</p>
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="footer-logo">TESCREAL</div>
+    <p class="footer-desc">A Research Atlas of Technology, Ideology &amp; Humanity · 技术思想 · 科技网络 · 人类未来</p>
+    <div class="footer-links">
+      <a href="{{ site.baseurl }}/">首页</a>
+      <a href="{{ site.baseurl }}/research/">研究文献库</a>
+      <a href="{{ site.baseurl }}/knowledge-base/">知识库</a>
+      <a href="{{ site.baseurl }}/references.bib">BibTeX</a>
+      <a href="{{ site.baseurl }}/sitemap.xml">Sitemap</a>
+    </div>
+    <p class="footer-copyright">最后更新 2026-12-22 · 仅供研究与教育目的 · <a href="{{ site.baseurl }}/#sources">证据分级说明</a></p>
+  </footer>
+
+  <script>
+    // Highlight the section a hash link points to (e.g. /research/#agi).
+    (function () {
+      function mark() {
+        document.querySelectorAll('.target-hit').forEach(function (el) { el.classList.remove('target-hit'); });
+        var id = decodeURIComponent(location.hash.slice(1));
+        if (!id) return;
+        var el = document.getElementById(id);
+        if (!el) return;
+        if (el.tagName !== 'H2' && el.tagName !== 'H3') {
+          el = (el.closest('p') && el.closest('p').nextElementSibling) || el.nextElementSibling;
+        }
+        if (el) el.classList.add('target-hit');
+      }
+      window.addEventListener('hashchange', mark);
+      mark();
+    })();
+  </script>
+</body>
+</html>

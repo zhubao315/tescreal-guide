@@ -10,3 +10,10 @@ plugins:
 
 exclude:
   - scripts
+
+# Research pages share the landing page's nav, palette and typography.
+defaults:
+  - scope:
+      path: "research"
+    values:
+      layout: atlas

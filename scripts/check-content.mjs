@@ -74,6 +74,7 @@ for (const file of [...htmlFiles, ...mdFiles]) {
   for (const m of text.matchAll(re)) {
     const target = m[1].trim();
     if (!target || target.startsWith('#')) continue;
+    if (target.includes('{{') || target.includes('{%')) continue; // Liquid: resolved at build
     if (EXTERNAL.test(target)) {
       externalLinks.add(target);
       continue;

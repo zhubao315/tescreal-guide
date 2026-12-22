@@ -36,6 +36,8 @@ TESCREAL 是 Timnit Gebru 与 Émile Torres 提出的缩写，指 Transhumanism�
 │   └── check-content.mjs       # 零依赖内容校验（CI 同款）
 ├── research/
 │   └── index.md                # 研究文献库（证据标准、专题索引、年度观察）
+├── _layouts/
+│   └── atlas.html              # 研究页共享布局（与落地页同导航/配色/排版）
 ├── data/                       # 人物/组织/关系数据集 + Schema（CI 校验）
 ├── references.bib              # BibTeX 引用库
 ├── TESCREAL-Research-Report.md # 长文研究报告

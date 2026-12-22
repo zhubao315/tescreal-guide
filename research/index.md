@@ -1,4 +1,6 @@
 ---
+title: 研究文献库
+nav_active: research
 type: report
 status: reviewed
 confidence: medium
