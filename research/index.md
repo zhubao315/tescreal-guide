@@ -155,4 +155,5 @@ counterarguments:
 - 更新频率：随新一手资料或用户报告更正；每条有 `updated_at` 与来源。
 - 更正政策：发现错误时保留更正记录，不静默删除（见 CHANGELOG）。
 - 贡献：欢迎 Issue 提交带来源的更正或新文献；不接受无来源的人物指控与资金关系断言。
+- 术语口径见 [`knowledge-base/GLOSSARY.md`](../knowledge-base/GLOSSARY.md)（全站唯一）。
 - 引用格式见 [`references.bib`](../references.bib)；frontmatter 规范见 [`knowledge-base/SCHEMA.md`](../knowledge-base/SCHEMA.md)。

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#E9E6DE" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#D2B47A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D2B47A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0B1420"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#D2B47A" stroke-opacity="0.35"/>
+
+  <text x="80" y="110" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#D2B47A">ZHUBAO315.GITHUB.IO / TESCREAL-GUIDE</text>
+
+  <text x="76" y="258" font-family="Georgia, 'Times New Roman', serif" font-size="132" letter-spacing="4" fill="#E9E6DE">TESCREAL</text>
+
+  <rect x="80" y="292" width="140" height="2" fill="#D2B47A"/>
+
+  <text x="80" y="356" font-family="Helvetica, Arial, sans-serif" font-size="38" letter-spacing="12" fill="#D2B47A">RESEARCH ATLAS</text>
+  <text x="80" y="398" font-family="Helvetica, Arial, sans-serif" font-size="21" letter-spacing="2" fill="#AEB8C4">Technology · Ideology · Humanity · Future</text>
+
+  <text x="80" y="530" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#D2B47A">T · E · S · C · R · EA · L</text>
+  <text x="80" y="562" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#93A0B0">IDEAS · NETWORKS · REALITY · CRITIQUE</text>
+
+  <text x="1120" y="562" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#93A0B0">2026</text>
+</svg>

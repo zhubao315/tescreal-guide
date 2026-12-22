@@ -13,7 +13,7 @@
 | **S** | 奇点主义 | Singularitarianism | 技术奇点与超级智能 |
 | **C** | 宇宙主义 | Cosmism | 星际文明与太空使命 |
 | **R** | 理性主义 | Rationalism | 认知工具与概率思维 |
-| **E** | 有效利他主义 | Effective Altruism | 最大化善的影响力 |
+| **EA** | 有效利他主义 | Effective Altruism | 最大化善的影响力 |
 | **L** | 长期主义 | Longtermism | 未来世代的道德责任 |
 
 ### 人物档案 [→](figures/)
