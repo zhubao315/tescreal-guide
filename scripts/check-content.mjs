@@ -91,6 +91,8 @@ const BANNED = [
   ['有限与无限的游戏', '误引书目：麦卡斯基尔的是《What We Owe the Future》'],
   ['2030年将实现人类水平AI', '库兹韦尔本人的预测是 2029 前后'],
   ['超越极点', '赫胥黎相关文献应为《New Bottles for New Wine》（1957）'],
+  ['<strong style="color: var(--color-a);">A</strong> 长期主义', 'TESCREAL 末字母是 L（Longtermism），不是 A'],
+  ['| **A** | 长期主义', 'TESCREAL 末字母是 L（Longtermism），不是 A'],
 ];
 for (const file of [...htmlFiles, ...mdFiles]) {
   const text = readFileSync(file, 'utf8');
@@ -104,6 +106,10 @@ for (const file of [...htmlFiles, ...mdFiles]) {
 const index = readFileSync(join(ROOT, 'index.html'), 'utf8');
 if (!index.includes('扩展主义')) err('index.html', 'canonical term 扩展主义 missing');
 if (!index.includes('Extropianism')) err('index.html', 'Extropianism missing');
+// The acronym's last letter is L for Longtermism.
+if (!index.includes('<strong style="color: var(--color-a);">L</strong> 长期主义')) {
+  err('index.html', 'quick reference must label Longtermism as L');
+}
 
 // ---------------------------------------------------------------- 3. frontmatter
 const STATUS = new Set(['draft', 'reviewed', 'verified', 'deprecated']);
