@@ -9,7 +9,7 @@
 | 字母 | 流派 | 英文名 | 核心关切 |
 |:---:|:---|:---|:---|
 | **T** | 超人类主义 | Transhumanism | 人体增强与后人类未来 |
-| **E** | 反熵主义 | Extropianism | 对抗熵增，追求生命扩展 |
+| **E** | 扩展主义 | Extropianism | 对抗熵增，追求生命扩展 |
 | **S** | 奇点主义 | Singularitarianism | 技术奇点与超级智能 |
 | **C** | 宇宙主义 | Cosmism | 星际文明与太空使命 |
 | **R** | 理性主义 | Rationalism | 认知工具与概率思维 |
@@ -35,7 +35,7 @@
 ### 按流派浏览
 
 1. [超人类主义 (Transhumanism)](transhumanism/) — 人体增强的哲学基础
-2. [反熵主义 (Extropianism)](extropianism/) — Max More的逆熵哲学
+2. [扩展主义 (Extropianism)](extropianism/) — Max More的逆熵哲学
 3. [奇点主义 (Singularitarianism)](singularitarianism/) — 技术奇点的信仰体系
 4. [宇宙主义 (Cosmism)](cosmism/) — 俄罗斯太空哲学传统
 5. [理性主义 (Rationalism)](rationalism/) — LessWrong与序列教材
@@ -47,15 +47,15 @@
 - [TESCREAL批判：优生学与乌托邦承诺](./critiques/tescreal-critique.md) — Gebru & Torres论文解读
 - [技术奇点的历史演变](./concepts/technological-singularity.md)
 - [存在性风险 (X-Risk) 框架](./concepts/existential-risk.md)
-- [优生学传统与TESCREAL](./critiques/eugenics-connection.md)
+- [优生学传统与TESCREAL](./concepts/eugenics-connection.md)
 
 ---
 
 ## 知识库元信息
 
 **创建日期**: 2026-04-20  
-**最后更新**: 2026-04-20  
-**知识库版本**: 1.0  
+**最后更新**: 2026-12-22  
+**知识库版本**: 2.1  
 **涵盖范围**: TESCREAL七大流派、历史人物、核心概念、批判视角
 
 ---

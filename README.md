@@ -1,90 +1,82 @@
 # TESCREAL 完整指南
 
-一个精美的静态网页，深入探索硅谷技术精英的隐秘世界观。
+> 对 TESCREAL 思想谱系的结构化中文导览：七大流派、内在联系、批判与元批判、2025–2026 语境更新，以及可追溯到来源的知识库。
 
-## 概述
+- **在线站点**：<https://zhubao315.github.io/tescreal-guide/>
+- **知识库**：<https://zhubao315.github.io/tescreal-guide/knowledge-base/>
+- **最后更新**：2026-12-22
 
-TESCREAL 是一个由计算机科学家 Timnit Gebru 与哲学家 Émile Torres 于 2023 年提出的术语，用来描述硅谷及科技行业精英群体中盛行的一系列相互交织的技术乌托邦意识形态。
+## 这是什么
 
-## 七大流派
+TESCREAL 是 Timnit Gebru 与 Émile Torres 提出的缩写，指 Transhumanism、Extropianism、Singularitarianism、Cosmism、Rationalism、Effective Altruism、Longtermism 七种相互交织的技术乌托邦思想。本站做三件事：
 
-| 字母 | 流派 | 英文 | 核心概念 |
-|------|------|------|----------|
-| **T** | 超人类主义 | Transhumanism | 通过技术超越人类限制 |
-| **E** | 反熵主义 | Extropianism | 对抗熵增，追求无限进化 |
-| **S** | 奇点主义 | Singularitarianism | 技术奇点与超智能 |
-| **C** | 宇宙主义 | Cosmism | 星际文明与宇宙使命 |
-| **R** | 理性主义 | Rationalism | 逻辑与证据优先 |
-| **E** | 有效利他 | Effective Altruism | 最大化善意影响 |
-| **A** | 长期主义 | Longtermism | 关注遥远未来 |
+1. **解释**每个流派的来源、主张与代表文献；
+2. **区分**哪些是已验证事实、机构文档、二手评论，哪些只是推测或未核验；
+3. **呈现争议**：包括对 TESCREAL 框架本身的元批判，而不是只做单向宣传。
 
-## 技术特性
+## 术语说明（重要）
 
-- **响应式设计**：完美适配桌面端、移动端和平板设备
-- **现代视觉效果**：星空背景、渐变动画、流畅过渡
-- **交互式图表**：展示七大流派的内在联系
-- **无障碍设计**：支持键盘导航和屏幕阅读器
-- **高性能**：纯静态HTML，无依赖服务器
-
-## 快速开始
-
-### 本地预览
-
-直接在浏览器中打开 `index.html` 文件即可查看。
-
-或使用任意静态服务器：
-
-```bash
-# Python 3
-python -m http.server 8000
-
-# Node.js (npx)
-npx serve .
-
-# PHP
-php -S localhost:8000
-```
-
-然后访问 http://localhost:8000
-
-### 部署到 GitHub Pages
-
-1. Fork 或克隆此仓库
-2. 进入仓库设置 (Settings)
-3. 在 Pages 选项中选择 `main` 分支和 `/ (root)` 目录
-4. 保存后等待几分钟，你的站点将上线
+- **Extropianism 统一译作「扩展主义」**（旧版本站译「反熵主义」，已弃用）。 <!-- terms-ok: documents a corrected/deprecated term -->
+- `extropy` 是 Max More 为 `entropy` 构造的反义词，不是 `trans-` 与 `entropy` 的合成词。中文解释常见「外熵」「逆熵增」等说法，但它们是解释性译法，不是字面定义。
+- 详细说明见首页 E 模块与 `knowledge-base/extropianism/README.md`。
 
 ## 项目结构
 
 ```
-tescreal-concept/
-├── index.html    # 主页面（包含所有样式和脚本）
-├── README.md     # 项目说明文档
-└── LICENSE       # MIT 许可证
+.
+├── index.html                  # 主站（单文件：样式 + 内容 + 交互）
+├── knowledge-base/
+│   ├── index.html              # 知识库索引
+│   ├── SCHEMA.md               # Markdown frontmatter 规范
+│   ├── figures/                # 人物档案（13 篇）
+│   ├── concepts/               # 概念条目（5 篇）
+│   ├── critiques/              # 批判长文
+│   └── <movement>/             # 七个流派：index.html + README.md
+├── scripts/
+│   └── check-content.mjs       # 零依赖内容校验（CI 同款）
+├── references.bib              # BibTeX 引用库
+├── TESCREAL-Research-Report.md # 长文研究报告
+├── CHANGELOG.md
+└── .github/workflows/ci.yml     # 推送/PR 自动跑内容校验
 ```
 
-## 设计参考
+## 本地预览
 
-- **字体**：Space Grotesk (标题)、Noto Sans SC (正文)、Cormorant Garamond (引用)
-- **配色**：深空黑背景 + 七色流散（每个流派独特颜色）
-- **动画**：AOS 动画库 + CSS 原生动画
+纯静态站点，无构建步骤：
 
-## 浏览器兼容性
+```bash
+python3 -m http.server 8000
+# 或 npx serve .
+```
 
-- Chrome 90+
-- Firefox 88+
-- Safari 14+
-- Edge 90+
+然后访问 <http://localhost:8000>。
 
-## 致谢
+## 质量门禁
 
-内容参考以下来源：
+```bash
+node scripts/check-content.mjs          # 离线：内部链接、术语、frontmatter、证据标签、标签配平
+node scripts/check-content.mjs --online # 额外 HEAD 外链（网络受限时会有警告，不影响离线结果）
+```
 
-- [TESCREAL.org](https://tescreal.org/)
-- [DAIR Institute - TESCREAL](https://www.dair-institute.org/projects/tescreal/)
-- [Montreal Ethics Centre - TESCREAL Bundle](https://montrealethics.ai/the-tescreal-bundle/)
-- 知乎专栏相关深度文章
+CI 在每次 push / PR 上运行离线检查。规则要点：
+
+- 内部链接必须可达（`X.html` 可由 `X.md` 满足，因为 GitHub Pages 通过 Jekyll 渲染 Markdown）；
+- 禁用旧译名「反熵主义」与已知误引； <!-- terms-ok: documents a corrected/deprecated term -->
+- Markdown frontmatter（若存在）必须有 `type/status/confidence/updated_at`；
+- 证据标签只能取 `ev-verified / ev-primary / ev-secondary / ev-unverified`。
+
+## 引用规范
+
+- 引用条目统一登记在 [`references.bib`](references.bib)（BibTeX）。
+- 文中引用建议格式：`作者（年份）` 或 `[作者, 年份]`，链接到「来源与证据分级」对应条目。
+- 证据分级：**一手文献**（同行评审/原著/法规）> **机构文档** > **二手评论** > **本站综合**。二手综述（如百科）只作检索入口。
+
+## 已知限制
+
+- 2025–2026 的机构立场与资金流向未逐一核实，集中列在首页「待人工核实的事实清单」。
+- 真机与屏幕阅读器无障碍复核属于人工范围。
+- 知识库的旧条目仍在逐步迁移到 frontmatter schema（见 `knowledge-base/SCHEMA.md`）。
 
 ## 许可证
 
-MIT License - 欢迎自由使用和修改
+MIT License。

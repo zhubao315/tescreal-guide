@@ -12,7 +12,7 @@
 
 ## 生平
 
-博斯特罗姆出生于瑞典，在斯德哥尔摩大学学习，后在伦敦大学学院获得博士学位，导师为约翰·努斯鲍姆(N Martha Nussbaum)。2005年，他与伙伴共同创立牛津大学人类未来研究所(FHI)，成为全球存在性风险研究的学术中心。
+博斯特罗姆出生于瑞典，在斯德哥尔摩大学学习，后在伦敦政治经济学院（LSE）获得哲学博士学位。2005 年，他在牛津参与创立人类未来研究所（FHI），该所成为全球存在性风险研究的学术中心之一（FHI 已于 2024 年关闭，此处记录其历史角色）。
 
 ## 核心贡献
 
@@ -45,7 +45,7 @@
 ## 代表著作
 
 1. *Superintelligence: Paths, Dangers, Strategies* (2014)
-2. *The Precipice: Existential Risk and the Future of Humanity* (2020, 托比·奥德)
+2. 相关但非本人著作：Toby Ord, *The Precipice: Existential Risk and the Future of Humanity* (2020)
 3. *Global Catastrophic Risks* (2008, 合著)
 
 ## 相关链接

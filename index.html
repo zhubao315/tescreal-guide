@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
   <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="深入探索TESCREAL：硅谷技术精英的隐秘世界观。了解超人类主义、反熵主义、奇点主义、宇宙主义、理性主义、有效利他主义与长期主义七大技术哲学流派及其内在关联。">
-    <meta name="keywords" content="TESCREAL, 超人类主义, 反熵主义, 奇点主义, 宇宙主义, 理性主义, 有效利他主义, 长期主义, 技术哲学, 硅谷">
+    <meta name="description" content="深入探索TESCREAL：硅谷技术精英的隐秘世界观。了解超人类主义、扩展主义、奇点主义、宇宙主义、理性主义、有效利他主义与长期主义七大技术哲学流派及其内在关联。">
+    <meta name="keywords" content="TESCREAL, 超人类主义, 扩展主义, 奇点主义, 宇宙主义, 理性主义, 有效利他主义, 长期主义, 技术哲学, 硅谷">
     <meta name="author" content="TESCREAL Research">
     <meta property="og:title" content="TESCREAL 完整指南 | 技术哲学的七大流派">
     <meta property="og:description" content="深入探索塑造硅谷未来的七大技术哲学流派">
@@ -32,7 +32,7 @@
             /* Text Colors */
             --text-primary: #f8fafc;
             --text-secondary: #94a3b8;
-            --text-muted: #64748b;
+            --text-muted: #8b98ab;
             
             /* TESCREAL Module Colors */
             --color-t: #F472B6;  /* Transhumanism - Pink */
@@ -1218,6 +1218,66 @@
                 display: none;
             }
         }
+
+        /* ========== Evidence & 2026 Context ========== */
+        .evidence-tag {
+            display: inline-block;
+            padding: 0.1rem 0.55rem;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+        .ev-verified { background: rgba(52, 211, 153, 0.14); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.4); }
+        .ev-primary { background: rgba(96, 165, 250, 0.14); color: #60A5FA; border: 1px solid rgba(96, 165, 250, 0.4); }
+        .ev-secondary { background: rgba(251, 191, 36, 0.12); color: #FBBF24; border: 1px solid rgba(251, 191, 36, 0.35); }
+        .ev-unverified { background: rgba(251, 113, 133, 0.12); color: #FB7185; border: 1px solid rgba(251, 113, 133, 0.35); }
+
+        .context-table { width: 100%; border-collapse: collapse; margin: 2rem 0; font-size: 0.92rem; }
+        .context-table th, .context-table td {
+            border: 1px solid var(--border-subtle);
+            padding: 0.75rem 0.9rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .context-table th { background: rgba(255, 255, 255, 0.04); color: var(--text-primary); font-family: var(--font-heading); }
+        .context-table td { color: var(--text-secondary); }
+
+        .update-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.5rem;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 1.5rem;
+        }
+
+        .source-list { list-style: none; max-width: 900px; margin: 0 auto; display: grid; gap: 0.75rem; }
+        .source-list li {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 0.9rem 1.1rem;
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+        .source-list a { color: var(--color-e1); text-decoration: none; }
+        .source-list a:hover { text-decoration: underline; }
+
+        .to-verify {
+            border-left: 3px solid var(--color-e2);
+            background: rgba(251, 113, 133, 0.05);
+            border-radius: 0 12px 12px 0;
+            padding: 1.25rem 1.5rem;
+            margin: 2rem 0;
+        }
+        .to-verify h3 { font-family: var(--font-heading); margin-bottom: 0.75rem; font-size: 1.05rem; }
+        .to-verify li { color: var(--text-secondary); margin: 0.35rem 0 0.35rem 1.25rem; font-size: 0.92rem; }
     </style>
   <script src="https://zhubao315.github.io/js/zhubao-analytics.js" async fetchpriority="low"
           data-site-id="tescreal-guide" data-site-group="THINK" data-repo="zhubao315/tescreal-guide"></script>
@@ -1236,7 +1296,9 @@
                 <li><a href="#modules">七大流派</a></li>
                 <li><a href="#connections">内在联系</a></li>
                 <li><a href="#criticism">批判视角</a></li>
+                <li><a href="#meta-criticism">元批判</a></li>
                 <li><a href="#timeline">发展历程</a></li>
+                <li><a href="#context-2025">2025–2026</a></li>
                 <li><a href="knowledge-base/" class="nav-knowledge-base">知识库</a></li>
             </ul>
             <button class="nav-toggle" id="navToggle" aria-label="菜单">
@@ -1250,7 +1312,7 @@
     <!-- Table of Contents -->
     <div class="toc" id="toc">
         <div class="toc-item" data-label="超人类主义" data-target="module-t"></div>
-        <div class="toc-item" data-label="反熵主义" data-target="module-e1"></div>
+        <div class="toc-item" data-label="扩展主义" data-target="module-e1"></div>
         <div class="toc-item" data-label="奇点主义" data-target="module-s"></div>
         <div class="toc-item" data-label="宇宙主义" data-target="module-c"></div>
         <div class="toc-item" data-label="理性主义" data-target="module-r"></div>
@@ -1258,9 +1320,10 @@
         <div class="toc-item" data-label="长期主义" data-target="module-a"></div>
     </div>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="hero" id="hero">
-        <div class="hero-badge">2023年由 Timnit Gebru 与 Émile Torres 提出</div>
+        <div class="hero-badge">2023 年由 Timnit Gebru 与 Émile Torres 提出 · 2026 语境更新版</div>
         <h1>TESCREAL</h1>
         <p class="hero-pronunciation">/ˈtɛskriːɔːl/ · 读作 "tes-cree-all"</p>
         <p class="hero-subtitle">硅谷精英的隐秘认知暗码，塑造人工智能未来的七大技术哲学流派</p>
@@ -1288,8 +1351,8 @@
             <div class="intro-content">
                 <div class="intro-text" data-aos="fade-right">
                     <h2 class="section-title">什么是 TESCREAL？</h2>
-                    <p>TESCREAL 是一个由计算机科学家 Timnit Gebru 与哲学家 Émile Torres 于 2023 年提出的新术语，旨在描述硅谷及科技行业精英群体中盛行的一系列相互交织的技术乌托邦意识形态。这个概念迅速成为理解当代科技巨头世界观的关键框架。</p>
-                    <p>这七个字母代表了七种相互关联的哲学思潮：超人类主义（Transhumanism）、反熵主义（Extropianism）、奇点主义（Singularitarianism）、宇宙主义（Cosmism）、理性主义（Rationalism）、有效利他主义（Effective Altruism）以及长期主义（Longtermism）。</p>
+                    <p>TESCREAL 是由计算机科学家 Timnit Gebru 与哲学家 Émile Torres 于 2023 年公开提出的术语，用以概括硅谷及科技行业精英群体中相互交织的一组技术乌托邦意识形态；两人 2024 年发表于《First Monday》的论文 The TESCREAL bundle 对其做了系统论述。该框架被 AI 伦理与技术哲学研究广泛引用，同时也受到来自有效利他主义和理性主义社区的公开反驳（见"方法论元批判"）。</p>
+                    <p>这七个字母代表了七种相互关联的哲学思潮：超人类主义（Transhumanism）、扩展主义（Extropianism）、奇点主义（Singularitarianism）、宇宙主义（Cosmism）、理性主义（Rationalism）、有效利他主义（Effective Altruism）以及长期主义（Longtermism）。</p>
                     <p>尽管这些思潮各有其独特的理论根源与发展脉络，但在硅谷精英的实践中，它们被有机地编织在一起，形成了一套统一的世界观体系，深刻影响着人工智能发展方向、生物技术投资决策以及未来社会愿景的构建。</p>
                 </div>
                 <div class="intro-visual" data-aos="fade-left">
@@ -1302,7 +1365,7 @@
                             </div>
                             <div class="orbit-item">
                                 <div class="orbit-icon" style="background: var(--color-e1);">E</div>
-                                <span>反熵</span>
+                                <span>扩展</span>
                             </div>
                         </div>
                         <div class="orbit-ring">
@@ -1354,7 +1417,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>超人类主义是TESCREAL的核心支柱，主张通过生物技术、人工智能、基因工程等先进技术彻底改造人类有机体，实现对疾病、衰老和认知限制的超越。这一思潮最早可追溯至英国生物学家朱利安·赫胥黎于1952年的开创性论述。</p>
+                        <p>超人类主义是TESCREAL的核心支柱，主张通过生物技术、人工智能、基因工程等先进技术彻底改造人类有机体，实现对疾病、衰老和认知限制的超越。这一术语最早见于英国生物学家朱利安·赫胥黎 1957 年文集《New Bottles for New Wine》（《新酒新瓶》）中的〈Transhumanism〉一文。</p>
                         <ul class="module-features">
                             <li>追求人类寿命延长乃至永生</li>
                             <li>通过神经接口增强认知能力</li>
@@ -1376,12 +1439,12 @@
                         <div class="module-icon">⚡</div>
                         <div class="module-title-group">
                             <div class="module-letter">E</div>
-                            <h3 class="module-name">反熵主义</h3>
+                            <h3 class="module-name">扩展主义</h3>
                             <span class="module-name-en">Extropianism</span>
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>反熵主义由马克斯·莫尔于1988年创立，其核心信念是系统性地对抗热力学第二定律所描述的熵增趋势，通过持续的技术进步维持并增强生命活力。该词由"超"(trans-)与"熵"(entropy)合成，象征着对自然衰退法则的反抗。</p>
+                        <p>扩展主义（Extropianism）源于 1988 年马克斯·莫尔（Max More）等人创办的《Extropy》杂志及随后的 Extropy Institute。extropy 是莫尔为 entropy（熵）构造的反义词，指一个系统在智能、功能秩序、活力与自我改善能力上的"向外扩展"，并非 "trans-（超）+ entropy" 的合成词。其核心不是字面意义上的"反物理熵"，而是以持续的技术与自我改造对抗衰退、扩展生命与心智的可能性。</p>
                         <ul class="module-features">
                             <li>动态理性思维与开放好奇心</li>
                             <li>自我超越与持续进化</li>
@@ -1390,7 +1453,7 @@
                         </ul>
                         <div class="module-keywords">
                             <span class="keyword">自我转变</span>
-                            <span class="keyword">逆熵</span>
+                            <span class="keyword">外熵</span>
                             <span class="keyword">技术乌托邦</span>
                             <span class="keyword">生命扩展</span>
                         </div>
@@ -1408,7 +1471,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>奇点主义以未来学家雷·库兹韦尔的"技术奇点"理论为核心，预言人工智能将在2030年前后超越人类智能，引发不可预测的技术爆炸。届时，机器将能够自我改进，导致智能以指数级速度增长，彻底改变人类文明的轨迹。</p>
+                        <p>奇点主义以未来学家雷·库兹韦尔的"技术奇点"理论为核心，库兹韦尔本人预测 2029 年前后达到人类水平的人工智能，并据此设想不可预测的技术爆炸。届时，机器将能够自我改进，导致智能以指数级速度增长，彻底改变人类文明的轨迹。</p>
                         <ul class="module-features">
                             <li>技术奇点的不可避免性</li>
                             <li>人工智能超越人类智能</li>
@@ -1435,7 +1498,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>宇宙主义起源于俄罗斯火箭科学家康斯坦丁·齐奥尔科夫斯基的宏大愿景，强调人类应超越地球摇篮，成为真正的星际物种。其核心信念包括宇宙中智慧生命的普遍性、星际殖民的必然性，以及人类文明向宇宙蔓延的神圣使命。</p>
+                        <p>宇宙主义起源于 19 世纪俄国的宇宙论传统：尼古拉·费奥多罗夫（Nikolai Fyodorov）提出以技术复活死者、征服自然的"共同事业"，其后康斯坦丁·齐奥尔科夫斯基把这一想象推向火箭工程与星际殖民。其核心信念包括宇宙中智慧生命的普遍性、星际殖民的可能性，以及人类文明向宇宙蔓延的使命叙事。</p>
                         <ul class="module-features">
                             <li>人类作为宇宙文明的一部分</li>
                             <li>星际殖民与文明扩展</li>
@@ -1462,7 +1525,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>理性主义在TESCREAL语境中强调以逻辑和证据作为认知世界的首要工具，源自启蒙运动的思想传统。在有效利他主义社区中，理性主义通过"序列"(The Sequences)等教材系统化地传授概率论、决策理论与认知偏差修正方法。</p>
+                        <p>在 TESCREAL 语境中，"理性主义"主要指 2000 年代兴起的 LessWrong 理性主义社区（与 Eliezer Yudkowsky 的序列文章密切相关），而非启蒙运动意义上的哲学理性主义。该社区以概率论、贝叶斯推理、决策理论与认知偏差修正为工具；LessWrong 于 2009 年上线，其方法论后来深刻影响了有效利他主义与 AI 安全讨论。</p>
                         <ul class="module-features">
                             <li>逻辑与推理作为认知基础</li>
                             <li>概率思维与贝叶斯推理</li>
@@ -1489,7 +1552,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>有效利他主义由哲学家彼得·辛格在《你能做的最大善事》中系统阐述，强调运用证据与理性最大化善的影响力。其核心问题"如何最有效地帮助他人？"驱动着该运动在慈善捐赠、职业选择与cause prioritization等方面的实践探索。</p>
+                        <p>有效利他主义的思想源头通常追溯到彼得·辛格 1972 年论文〈饥荒、富足与道德〉及 2009 年《The Life You Can Save》；2009–2011 年间，威廉·麦卡斯基尔、托比·奥德等人在牛津将其组织化为 Giving What We Can 与 Centre for Effective Altruism。该运动强调以证据和成本效益最大化善的影响力，核心问题"如何最有效地帮助他人？"驱动着慈善捐赠、职业选择与议题优先级（cause prioritization）的实践。</p>
                         <ul class="module-features">
                             <li>最大化积极影响的资源配置</li>
                             <li>基于证据的慈善有效性评估</li>
@@ -1516,7 +1579,7 @@
                         </div>
                     </div>
                     <div class="module-content">
-                        <p>长期主义是有效利他主义的逻辑延伸，主张当代人的道德责任应延伸至遥远的未来。威廉·麦askell在《有限与无限的游戏》中指出，未来可能存在数万亿有感知能力的存在，我们的首要任务是为他们创造更好的世界。</p>
+                        <p>长期主义是有效利他主义的逻辑延伸，主张当代人的道德责任应延伸至遥远的未来。威廉·麦卡斯基尔（William MacAskill）在《What We Owe the Future》（2022，《我们欠未来什么》）中系统论证：未来可能存在规模极其巨大的有感知存在，因此防范存在性风险是当代的优先事项。该立场也受到"当下苦难优先"等反驳（见批判视角）。</p>
                         <ul class="module-features">
                             <li>未来世代的道德重要性</li>
                             <li>防范存在性风险</li>
@@ -1594,7 +1657,7 @@
                 </div>
                 <div class="connection-node node-e1">
                     <span class="letter">E</span>
-                    <span class="name">反熵</span>
+                    <span class="name">扩展</span>
                 </div>
                 <div class="connection-node node-s">
                     <span class="letter">S</span>
@@ -1622,7 +1685,7 @@
                 <h3 style="font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 1rem;">核心逻辑链条</h3>
                 <p style="color: var(--text-secondary); line-height: 1.8;">
                     <strong style="color: var(--color-t);">超人类主义</strong>提供终极愿景 →
-                    <strong style="color: var(--color-e1);">反熵主义</strong>赋予行动动力 →
+                    <strong style="color: var(--color-e1);">扩展主义</strong>赋予行动动力 →
                     <strong style="color: var(--color-s);">奇点主义</strong>设定技术路径 →
                     <strong style="color: var(--color-c);">宇宙主义</strong>扩展时间尺度 →
                     <strong style="color: var(--color-r);">理性主义</strong>提供认知工具 →
@@ -1652,7 +1715,7 @@
                 <div class="criticism-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="criticism-icon">🧬</div>
                     <h3 class="criticism-title">优生学隐患</h3>
-                    <p class="criticism-desc">蒙特利尔伦理研究中心的研究指出，TESCREAL normative框架根植于二十世纪英美优生学传统，存在系统性歧视"不适合"人群的风险，这与民主价值观根本冲突。</p>
+                    <p class="criticism-desc">Gebru 与 Torres 的研究指出，TESCREAL 的规范框架根植于二十世纪英美优生学传统，存在系统性歧视"不适合"人群的风险，这与民主价值观根本冲突。该判断属于提出者的批判性论断，而非已被普遍接受的定论。<br><span class="evidence-tag ev-secondary">争议中：提出者论断</span></p>
                 </div>
 
                 <div class="criticism-card" data-aos="fade-up" data-aos-delay="300">
@@ -1682,6 +1745,47 @@
         </div>
     </section>
 
+    <!-- Meta-criticism Section -->
+    <section class="criticism" id="meta-criticism">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Meta-Critique</span>
+                <h2 class="section-title">方法论元批判</h2>
+                <p class="section-desc">对 TESCREAL 框架本身的批评与回应：它在哪里有效，在哪里需要克制</p>
+            </div>
+
+            <div class="criticism-grid">
+                <div class="criticism-card" data-aos="fade-up">
+                    <div class="criticism-icon">🧾</div>
+                    <h3 class="criticism-title">有效的用法：机构与资金重叠分析</h3>
+                    <p class="criticism-desc">追踪资助网络、人员交叉任职与共同的政策文本，是可证伪的经验研究。每条断言都应指向公开文件（资助披露、年报、人员页面）。<br><span class="evidence-tag ev-primary">证据等级：机构文档可核验</span></p>
+                </div>
+
+                <div class="criticism-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="criticism-icon">🧩</div>
+                    <h3 class="criticism-title">需要克制的用法：思想谱系归因</h3>
+                    <p class="criticism-desc">七个流派并非同一套纲领：EA 内部对长期主义有系统批评，e/acc 与 EA/安全派公开对立，理性主义社群也并非同质。把 TESCREAL 当作"单一意识形态"会抹平这些张力。<br><span class="evidence-tag ev-secondary">争议中：学术与公共评论</span></p>
+                </div>
+
+                <div class="criticism-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="criticism-icon">🔍</div>
+                    <h3 class="criticism-title">边界：从"重叠"到"阴谋论"的三道检验</h3>
+                    <p class="criticism-desc">(1) 是否有文件证据，而非仅靠人名重叠？(2) 是否区分个人、机构与思想传统？(3) 论断是否可被反例推翻？三项都通过才能作为强论断，否则只能标为假说。<br><span class="evidence-tag ev-secondary">方法论建议</span></p>
+                </div>
+            </div>
+
+            <div style="max-width: 860px; margin: 2.5rem auto 0; color: var(--text-secondary); line-height: 1.9;" data-aos="fade-up">
+                <p style="margin-bottom: 1rem;">
+                    <strong>反驳方的声音：</strong>技术伦理学者 James Hughes 等批评者认为，TESCREAL 叙事夸大了这些传统的连贯性，带有"左翼未来主义"的阴谋论色彩，且把政策分歧误读为统一的意识形态。
+                </p>
+                <p>
+                    <strong>提出方的回应：</strong>Gebru 与 Torres 的立场是：该框架描述的是共享的思想谱系与政策影响，而非秘密协调。本站的处理原则：同时呈现双方，不裁决动机；对事实性断言标注证据类型，对动机性断言保持"未证明"。
+                    <span class="evidence-tag ev-unverified">动机判断：未证明</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- Timeline Section -->
     <section class="timeline-section" id="timeline">
         <div class="container">
@@ -1699,25 +1803,25 @@
                     <p class="timeline-desc">进化论为超人类主义思想奠定科学基础，人类开始思考对自身进化的主动干预。</p>
                 </div>
 
-                <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-t);">
-                    <div class="timeline-dot"></div>
-                    <span class="timeline-year">1952</span>
-                    <h3 class="timeline-title">朱利安·赫胥黎首次使用"超人类主义"</h3>
-                    <p class="timeline-desc">英国生物学家朱利安·赫胥黎在其著作《超越极点》中首次系统阐述超人类主义概念。</p>
-                </div>
-
                 <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-c);">
                     <div class="timeline-dot"></div>
-                    <span class="timeline-year">1892-1903</span>
+                    <span class="timeline-year">1860s-1900s</span>
                     <h3 class="timeline-title">俄罗斯宇宙主义兴起</h3>
-                    <p class="timeline-desc">尼古拉·费奥多罗夫提出"共同事业哲学"，齐奥尔科夫斯基发展宇宙主义思想，强调人类向太空扩张的使命。</p>
+                    <p class="timeline-desc">尼古拉·费奥多罗夫提出"共同事业哲学"，齐奥尔科夫斯基发展火箭与太空思想；这一传统后来被称为俄罗斯宇宙主义。</p>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-t);">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">1957</span>
+                    <h3 class="timeline-title">朱利安·赫胥黎〈Transhumanism〉发表</h3>
+                    <p class="timeline-desc">英国生物学家朱利安·赫胥黎在文集《New Bottles for New Wine》（《新酒新瓶》）中发表〈Transhumanism〉一文，是"超人类主义"一词最常见的文献出处。</p>
                 </div>
 
                 <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-e1);">
                     <div class="timeline-dot"></div>
                     <span class="timeline-year">1988</span>
-                    <h3 class="timeline-title">马克斯·莫尔创立反熵主义</h3>
-                    <p class="timeline-desc">未来学家马克斯·莫尔提出反熵主义原则，系统性对抗熵增趋势，追求无限的生命扩展与自我超越。</p>
+                    <h3 class="timeline-title">extropy 概念与《Extropy》杂志</h3>
+                    <p class="timeline-desc">马克斯·莫尔等人创办《Extropy》杂志并提出以 extropy（entropy 的反义造词）为核心的扩展主义原则，随后成立 Extropy Institute；其含义是智能、秩序与活力的扩展，而非字面上的"反物理熵"。</p>
                 </div>
 
                 <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-s);">
@@ -1731,28 +1835,110 @@
                     <div class="timeline-dot"></div>
                     <span class="timeline-year">2005</span>
                     <h3 class="timeline-title">雷·库兹韦尔《奇点临近》</h3>
-                    <p class="timeline-desc">谷歌工程总监雷·库兹韦尔系统阐述技术奇点理论，预言2030年将实现人类水平AI。</p>
+                    <p class="timeline-desc">雷·库兹韦尔系统阐述技术奇点理论，本人预测 2029 年前后达到人类水平的人工智能。</p>
                 </div>
 
                 <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-r);">
                     <div class="timeline-dot"></div>
                     <span class="timeline-year">2009</span>
-                    <h3 class="timeline-title">有效利他主义运动兴起</h3>
-                    <p class="timeline-desc">哲学家彼得·辛格与威廉·麦askell等人在牛津大学创立有效利他主义中心，系统化推广利他主义实践。</p>
+                    <h3 class="timeline-title">有效利他主义运动组织化</h3>
+                    <p class="timeline-desc">托比·奥德与威廉·麦卡斯基尔在牛津发起 Giving What We Can（2009），其后成立 Centre for Effective Altruism（2011）；彼得·辛格的思想（1972 年论文、2009 年《The Life You Can Save》）是其主要理论源头之一。</p>
                 </div>
 
                 <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-a);">
                     <div class="timeline-dot"></div>
-                    <span class="timeline-year">2021</span>
+                    <span class="timeline-year">2022</span>
                     <h3 class="timeline-title">长期主义成为EA核心议题</h3>
-                    <p class="timeline-desc">威廉·麦askell《有限与无限的游戏》出版，长期主义在有效利他社区中获得核心地位。</p>
+                    <p class="timeline-desc">威廉·麦卡斯基尔《What We Owe the Future》（《我们欠未来什么》）出版，长期主义在有效利他社区中获得核心地位，也引发"当下苦难优先"的系统性反驳。</p>
                 </div>
 
                 <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-r);">
                     <div class="timeline-dot"></div>
                     <span class="timeline-year">2023</span>
                     <h3 class="timeline-title">TESCREAL概念正式提出</h3>
-                    <p class="timeline-desc">Timnit Gebru与Émile Torres正式提出TESCREAL概念，用以描述硅谷技术精英的意识形态综合体。</p>
+                    <p class="timeline-desc">Timnit Gebru 与 Émile Torres 公开提出 TESCREAL 概念，用以概括硅谷技术精英的意识形态组合；两人 2024 年在《First Monday》发表系统论文。</p>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-e2);">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2023</span>
+                    <h3 class="timeline-title">e/acc 与安全派公开分裂</h3>
+                    <p class="timeline-desc">有效加速主义（e/acc）以网络社群形式兴起，主张加速技术发展；同年 Vitalik Buterin 提出 d/acc（防御性加速）作为对照。EA/长期主义与 e/acc 的互相标签化成为 TESCREAL 讨论的现实背景。</p>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-r);">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2025</span>
+                    <h3 class="timeline-title">AI 治理进入实施阶段</h3>
+                    <p class="timeline-desc">欧盟《AI 法案》通用目的 AI（GPAI）义务于 2025 年 8 月生效；美国加州 SB 53（前沿 AI 透明度）于 2025 年 9 月 29 日签署、2026 年 1 月 1 日生效。监管从宣言转向合规文本。</p>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left" style="--dot-color: var(--color-s);">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2025</span>
+                    <h3 class="timeline-title">《Superintelligence Statement》发表</h3>
+                    <p class="timeline-desc">2025 年 10 月，Future of Life Institute 发起《Superintelligence Statement》，数百名科技与政治人物签署，呼吁禁止开发超级智能。它把"是否/如何造出超级智能"推向公共政策辩论。</p>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right" style="--dot-color: var(--color-t);">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-year">2025-2026</span>
+                    <h3 class="timeline-title">"AI 继任主义"（AI successionism）成为被命名的立场</h3>
+                    <p class="timeline-desc">"AI successionism" 指认为人类应当把未来交给人工超级智能（即使人类因此消失）的观点。它在 2025–2026 年的公共讨论中被命名并引发伦理争论，也被用来重新审视超人类主义与长期主义的边界。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2025-2026 Context Section -->
+    <section class="intro" id="context-2025">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Context 2025–2026</span>
+                <h2 class="section-title">语境更新：从概念命名到现实政治</h2>
+                <p class="section-desc">2023–2024 年是"命名阶段"；2025–2026 年的变化是：被命名的立场开始分叉，并被监管文本与公共声明锚定</p>
+            </div>
+
+            <div style="max-width: 1000px; margin: 0 auto;" data-aos="fade-up">
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                    下表只收录可以在公开文本中核对的事实（法条、机构声明、正式出版物）。对具体机构立场与资金流向，本站不逐一断言，列入"待核实清单"。
+                </p>
+
+                <div style="overflow-x: auto;">
+                    <table class="context-table">
+                        <thead>
+                            <tr><th>维度</th><th>2023–2024</th><th>2025–2026（已核验部分）</th><th>证据等级</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>内部派系</strong></td><td>e/acc 出现，与 EA/安全派公开对立</td><td>分裂持续；"AI 继任主义"（AI successionism）被命名并公开争论</td><td><span class="evidence-tag ev-secondary">二手评论</span></td></tr>
+                            <tr><td><strong>监管博弈</strong></td><td>欧盟《AI 法案》通过（2024）</td><td>GPAI 义务 2025-08 生效；加州 SB 53 于 2025-09-29 签署、2026-01-01 生效</td><td><span class="evidence-tag ev-primary">法规原文</span></td></tr>
+                            <tr><td><strong>机构变迁</strong></td><td>OpenAI 2023 董事会事件；EA 受 FTX 事件冲击</td><td>各机构立场持续调整（本站未逐一核实，不作断言）</td><td><span class="evidence-tag ev-unverified">待核实</span></td></tr>
+                            <tr><td><strong>公共安全外溢</strong></td><td>Bletchley 峰会（2023）等政府间表态</td><td>2025-10 FLI《Superintelligence Statement》，数百人签署，呼吁禁止超级智能</td><td><span class="evidence-tag ev-primary">机构声明</span></td></tr>
+                            <tr><td><strong>跨区域讨论</strong></td><td>讨论主要在英语 AI 伦理圈</td><td>中文与日文评论出现（如 TGC 中文文章、note 日文文章）</td><td><span class="evidence-tag ev-verified">页面已验证</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3 style="font-family: var(--font-heading); font-size: 1.35rem; margin: 2.5rem 0 1rem;">专题：AI 继任主义（AI Successionism）</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+                    "AI successionism" 指这样一种立场：人类应当把世界交给人工超级智能，即使这导致人类被取代或消失。它不同于"人类增强"式的超人类主义（人机融合、延长生命），也不同于多数长期主义论证（后者通常预设未来价值由人类或人类的后继者实现）。
+                </p>
+                <ul style="color: var(--text-secondary); margin: 0 0 1rem 1.5rem; line-height: 1.9;">
+                    <li><strong>与超人类主义的张力：</strong>增强论问"人如何变得更强"，继任论问"是否还应该有人"；前者以人类连续性为前提，后者明确接受断裂。</li>
+                    <li><strong>与长期主义的张力：</strong>长期主义关心"未来是否有价值"，继任论则主张"价值可以由非人类实现"。支持者认为这是逻辑上一致的延伸；反对者认为这是把"未来的价值"与"人类的未来"悄悄调包。</li>
+                    <li><strong>本站标注：</strong>上述区分是分析性整理（本站综合），不是某一流派的官方定义。</li>
+                </ul>
+
+                <div class="to-verify">
+                    <h3>⚠ 待人工核实的事实清单（不写入正文断言）</h3>
+                    <ul>
+                        <li>"AI successionism" 一词的最早出处与提出者（目前只确认它在 2025–2026 年被媒体使用）。</li>
+                        <li>2026 年各主要机构（OpenAI、Anthropic、Google DeepMind、FLI 等）的公开立场原文与日期。</li>
+                        <li>2025–2026 年 EA/长期主义相关基金会的资助流向（需一手披露文件）。</li>
+                        <li>欧洲高校相关研讨会的名称、时间与议程。</li>
+                        <li>中文与日文文章是否代表当地思想界主流——目前只证明"存在讨论"，不证明代表性。</li>
+                        <li>2026 年任何涉及安全事件或诉讼的具体进展（不写未判决案件；须以法院文书为准）。</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -1771,17 +1957,17 @@
                     TESCREAL代表了一种在硅谷极具影响力但对普通公众相当陌生的世界观。这一思想体系将技术乐观主义、精英责任意识与宏大的文明愿景融为一体，深刻塑造着全球科技发展的方向与优先级。
                 </p>
                 <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
-                    从超人类主义对人类超越的追求，到反熵主义对衰败的抵抗；从奇点主义对技术爆炸的期盼，到宇宙主义对星际文明的神往；从理性主义对认知工具的精炼，到有效利他主义对善的量化，再到长期主义对未来的道德锚定——这七种思潮共同编织出一幅关于人类未来的宏大叙事。
+                    从超人类主义对人类超越的追求，到扩展主义对衰败的抵抗；从奇点主义对技术爆炸的期盼，到宇宙主义对星际文明的神往；从理性主义对认知工具的精炼，到有效利他主义对善的量化，再到长期主义对未来的道德锚定——这七种思潮共同编织出一幅关于人类未来的宏大叙事。
                 </p>
                 <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem;">
                     然而，正如批评者所指出的，这幅蓝图中潜藏着精英主义、优生学隐患与环境不可持续性等深层矛盾。在拥抱技术进步的同时，保持批判性反思，确保技术发展服务于全体人类的福祉，而非仅仅服务于少数精英的愿景，仍是我们这个时代最重要的智识挑战。
                 </p>
 
                 <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 2rem; margin-top: 2rem;">
-                    <h4 style="font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: 1rem; color: var(--color-e1);">TESCREAL速查表</h4>
+                    <h3 style="font-family: var(--font-heading); font-size: 1.1rem; margin-bottom: 1rem; color: var(--color-e1);">TESCREAL速查表</h3>
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; font-size: 0.9rem;">
                         <div><strong style="color: var(--color-t);">T</strong> 超人类主义</div>
-                        <div><strong style="color: var(--color-e1);">E</strong> 反熵主义</div>
+                        <div><strong style="color: var(--color-e1);">E</strong> 扩展主义</div>
                         <div><strong style="color: var(--color-s);">S</strong> 奇点主义</div>
                         <div><strong style="color: var(--color-c);">C</strong> 宇宙主义</div>
                         <div><strong style="color: var(--color-r);">R</strong> 理性主义</div>
@@ -1789,6 +1975,36 @@
                         <div><strong style="color: var(--color-a);">A</strong> 长期主义</div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sources Section -->
+    <section class="intro" id="sources" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Sources &amp; Evidence</span>
+                <h2 class="section-title">来源与证据分级</h2>
+                <p class="section-desc">本站区分四类证据：一手文献 / 机构文档 / 二手评论 / 本站综合；未核验内容不写成断言</p>
+            </div>
+
+            <ul class="source-list" data-aos="fade-up">
+                <li><span class="evidence-tag ev-primary">同行评审</span> Gebru, T. &amp; Torres, É. (2024). <em>The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence</em>. First Monday. <a href="https://firstmonday.org/ojs/index.php/fm/article/view/13636" target="_blank" rel="noopener">firstmonday.org</a></li>
+                <li><span class="evidence-tag ev-primary">同行评审</span> Torres, É. (2025). <em>If Artificial Superintelligence Were to Cause Our Extinction, Would That Be So Bad?</em> Bioethics. <a href="https://www.erudit.org/en/journals/bioethics/2025-v8-n3-bioethics010132/1118904ar/" target="_blank" rel="noopener">erudit.org</a></li>
+                <li><span class="evidence-tag ev-secondary">评论·反驳方</span> Hughes, J. <em>Conspiracy Theories, Left Futurism, and the Attack on TESCREAL</em>. Institute for Ethics and Emerging Technologies. <a href="https://medium.com/institute-for-ethics-and-emerging-technologies/conspiracy-theories-left-futurism-and-the-attack-on-tescreal-456972fe02aa" target="_blank" rel="noopener">IEET</a></li>
+                <li><span class="evidence-tag ev-secondary">二手评论</span> Samuel, S. (2026). <em>The people who actually want AI to replace humanity</em>. Vox. <a href="https://www.vox.com/future-perfect/489976/ai-successionism-transhumanism-posthumanism" target="_blank" rel="noopener">vox.com</a></li>
+                <li><span class="evidence-tag ev-primary">机构声明</span> Future of Life Institute (2025-10). <em>Superintelligence Statement</em>. <a href="https://superintelligence-statement.org/" target="_blank" rel="noopener">superintelligence-statement.org</a></li>
+                <li><span class="evidence-tag ev-primary">法规原文</span> European Union. <em>Regulation (EU) 2024/1689</em>（AI Act）. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
+                <li><span class="evidence-tag ev-primary">法规原文</span> California. <em>SB 53, Transparency in Frontier Artificial Intelligence Act</em>（2025-09-29 签署）. <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53" target="_blank" rel="noopener">leginfo.legislature.ca.gov</a></li>
+                <li><span class="evidence-tag ev-secondary">二手评论·日文</span> 香川友志. <em>Deciphering Silicon Valley: What Is "TESCREAL"?</em> note. <a href="https://note.com/kagawatomo/n/n77c42525fe14" target="_blank" rel="noopener">note.com</a></li>
+                <li><span class="evidence-tag ev-secondary">二手评论·中文</span> 《AI 固然惊人，却绝非超越》. 提摩太国际（TGC）中文. <a href="https://www.tgcchinese.org/article/ai-impressive-not-transcendent" target="_blank" rel="noopener">tgcchinese.org</a></li>
+                <li><span class="evidence-tag ev-secondary">二手综述</span> Wikipedia: <em>Extropianism</em> / <em>AI successionism</em>（仅作检索入口，不作最终依据）。</li>
+            </ul>
+
+            <div class="update-meta">
+                <span>最后更新：2026-12-22</span>
+                <span>版本：2.1</span>
+                <span>维护：zhubao315</span>
             </div>
         </div>
     </section>
@@ -1809,15 +2025,15 @@
                     </div>
                     <div style="width: 1px; height: 20px; background: var(--border-subtle);"></div>
                     <div style="display: flex; gap: 0.5rem; align-items: center; color: var(--text-secondary);">
-                        <span style="color: var(--color-e1);">15+</span> 历史人物
+                        <span style="color: var(--color-e1);">13</span> 人物档案
                     </div>
                     <div style="width: 1px; height: 20px; background: var(--border-subtle);"></div>
                     <div style="display: flex; gap: 0.5rem; align-items: center; color: var(--text-secondary);">
-                        <span style="color: var(--color-s);">10+</span> 核心概念
+                        <span style="color: var(--color-s);">5</span> 概念条目
                     </div>
                     <div style="width: 1px; height: 20px; background: var(--border-subtle);"></div>
                     <div style="display: flex; gap: 0.5rem; align-items: center; color: var(--text-secondary);">
-                        <span style="color: var(--color-e2);">5+</span> 批判视角
+                        <span style="color: var(--color-e2);">1</span> 批判长文
                     </div>
                 </div>
                 <a href="knowledge-base/" class="btn btn-primary" style="font-size: 1.1rem; padding: 1.25rem 2.5rem;">
@@ -1826,6 +2042,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -1839,7 +2057,7 @@
                 <a href="https://handwiki.org/wiki/Philosophy:TESCREAL" target="_blank" rel="noopener">HandWiki</a>
                 <a href="https://zhuanlan.zhihu.com/p/2013549964521926903" target="_blank" rel="noopener">知乎专栏</a>
             </div>
-            <p class="footer-copyright">本文档仅供研究与教育目的 · 内容基于公开学术资料整理</p>
+            <p class="footer-copyright">本文档仅供研究与教育目的 · 内容基于公开学术资料整理 · 最后更新 2026-12-22 · <a href="#sources" style="color: var(--color-e1);">证据分级说明</a></p>
         </div>
     </footer>
 

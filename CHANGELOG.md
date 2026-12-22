@@ -6,3 +6,18 @@
 后续用户可见行为变更在此记录。
 
 ## [Unreleased]
+
+## [2.1] - 2026-12-22
+
+### Changed
+- **术语校准**：Extropianism 全站统一为「扩展主义」（旧译「反熵主义」弃用），并修正词源表述——extropy 是 entropy 的反义造词，不是 "trans- + entropy"；同步修正 meta description/keywords、知识库 17 个文件。 <!-- terms-ok: documents a corrected/deprecated term -->
+- **事实修正**：赫胥黎〈Transhumanism〉为 1957 年《New Bottles for New Wine》（原写 1952《超越极点》）；有效利他主义组织化为 2009 Giving What We Can / 2011 CEA（原误写 2009 CEA）；长期主义代表作改为麦卡斯基尔《What We Owe the Future》(2022)（原误引《有限与无限的游戏》）；宇宙主义补费奥多罗夫源头；库兹韦尔预测标注为 2029（个人预测）。 <!-- terms-ok: documents a corrected/deprecated term -->
+- **统计口径**：知识库统计改为实数（13 人物档案 / 5 概念条目 / 1 批判长文），移除未兑现的 "15+/10+/5+" 宣称。
+- **人物档案**：修正 Bostrom 条目（博士院校、误列他人著作）与 MacAskill 条目（CEA 年份）；新增 8 篇档案（Huxley、More、Vinge、Kurzweil、Ord、Fedorov、Tsiolkovsky、Torres）。
+
+### Added
+- 主站新板块：**方法论元批判**（有效用法 / 需克制之处 / 防阴谋论三道检验 + 反驳方与提出方立场）、**2025–2026 语境更新**（五维对照表、AI 继任主义专题、待人工核实清单）、**来源与证据分级**（四类证据 + 来源列表）。
+- 时间线补齐 2023 e/acc 分裂、2025 AI 治理实施（EU AI Act GPAI / 加州 SB 53）、2025-10 Superintelligence Statement、2025–2026 AI successionism 讨论。
+- 知识库：`SCHEMA.md`（frontmatter 规范）、5 个概念条目（含 AI 继任主义、优生学联系三层断言拆解、AI 对齐、技术奇点）、`references.bib`。
+- 工程：`scripts/check-content.mjs`（零依赖：内部链接、术语黑名单、frontmatter、证据标签、标签配平）与 `.github/workflows/ci.yml`。
+- `README.md` 重写：架构树、质量门禁、引用规范、已知限制。

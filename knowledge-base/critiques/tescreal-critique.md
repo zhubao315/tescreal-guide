@@ -211,7 +211,7 @@ Gebru-Torres论文发表于:
 
 ### 相关条目
 
-- [超人类主义批判](../concepts/transhumanism-critique.md)
-- [有效利他主义的争议](../concepts/ea-controversy.md)
-- [AI伦理](../concepts/ai-ethics.md)
+- 超人类主义批判（待补条目）
+- 有效利他主义的争议（待补条目）
+- AI 伦理（待补条目）
 - [TESCREAL概览](../../README.md)
